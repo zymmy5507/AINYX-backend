@@ -45,7 +45,7 @@ ainyx-backend/
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/ainyx-backend.git
+git clone https://github.com/zymmy5507/AINYX-backend.git
 cd ainyx-backend
 
 # 2. Start Postgres + API
