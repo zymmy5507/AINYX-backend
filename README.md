@@ -191,3 +191,4 @@ Zap is zero-allocation structured logging. Each request gets an `X-Request-ID` h
 **`scratch` base image in Docker**
 The multi-stage build compiles a statically-linked binary and copies only that into a
 `scratch` image, resulting in a ~10 MB container with zero attack surface.
+# AINYX-backend
